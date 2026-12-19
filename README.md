@@ -2,6 +2,8 @@
 
 Turn a ride into a card and a short story. Free, private, installs to your phone, works offline. Plain HTML and JS, no framework, no build, no network calls, no account.
 
+**Try it now (no install):** https://jamitheone.github.io/ride-story/ — opens in any browser; "Add to Home Screen" to install it as an app.
+
 - Import a GPX file, or tap "Try a sample".
 - Ride log: every ride you import is kept on your device (localStorage).
 - Ride card: distance, moving time, average and top speed, climb, twisty score, stops, and the route line.
